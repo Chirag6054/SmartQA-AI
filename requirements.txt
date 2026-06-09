@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-classic
+langchain-google-genai
+langchain-huggingface
+sentence-transformers
+chromadb
+fastapi
+pydantic
+streamlit
+uvicorn
+pypdf

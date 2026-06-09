@@ -1,0 +1,23 @@
+# Python environment files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Configuration and Secrets
+.env
+*.env
+secrets.json
+
+# Local Vector Database storage (Do NOT upload your local db chunks)
+chroma_db/
+*.db
+*.sqlite3
+
+# OS specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
